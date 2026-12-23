@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Restaurant</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,serif;background:#f5f0e7;color:#252525}
+header{background:#14251d;padding:20px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{color:#c6a15b;font-size:28px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:0 12px;font-family:Arial}
+nav a:hover{color:#c6a15b}
+.hero{text-align:center;padding:65px 20px;background:linear-gradient(#14251dcc,#14251dcc),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400') center/cover;color:white}
+.hero h1{font-size:48px;color:#c6a15b;margin-bottom:12px}
+.hero p{font-family:Arial}
+.contact{padding:55px 8%;display:grid;grid-template-columns:1fr 1.2fr;gap:40px}
+.info h2,.form-area h2{color:#14251d;font-size:30px;margin-bottom:20px}
+.info p{font-family:Arial;color:#666;line-height:1.8;margin-bottom:20px}
+.info-box{background:white;padding:20px;margin:15px 0;border-left:4px solid #c6a15b;border-radius:5px}
+.info-box h3{color:#14251d;margin-bottom:8px}
+.info-box p{margin:0}
+form{background:white;padding:30px;border-radius:10px;box-shadow:0 5px 20px #0001}
+input,textarea{width:100%;padding:14px;margin:10px 0;border:1px solid #ddd;border-radius:5px;font-family:Arial;font-size:15px}
+textarea{height:130px;resize:vertical}
+button{background:#14251d;color:#c6a15b;padding:14px 30px;border:0;border-radius:5px;cursor:pointer;font-size:15px}
+button:hover{background:#c6a15b;color:#14251d}
+#message{margin-top:15px;color:#176b40;font-family:Arial}
+footer{text-align:center;background:#14251d;color:white;padding:25px;font-family:Arial}
+footer span{color:#c6a15b}
+@media(max-width:700px){header{justify-content:center;gap:15px}nav{text-align:center}nav a{margin:5px;font-size:13px}.contact{grid-template-columns:1fr}.hero h1{font-size:36px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">RESTAURANT.</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="about.html">About</a>
+<a href="reservation.html">Reservation</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Contact Us</h1>
+<p>We would love to hear from you.</p>
+</section>
+
+<section class="contact">
+<div class="info">
+<h2>Get In Touch</h2>
+<p>Have a question or feedback? Send us a message. We are happy to hear from you.</p>
+
+<div class="info-box">
+<h3>Our Location</h3>
+<p>Your Restaurant Address, Tirupati, Andhra Pradesh</p>
+</div>
+
+<div class="info-box">
+<h3>Phone Number</h3>
+<p>+91 XXXXX XXXXX</p>
+</div>
+
+<div class="info-box">
+<h3>Email Address</h3>
+<p>restaurant@example.com</p>
+</div>
+
+<div class="info-box">
+<h3>Opening Hours</h3>
+<p>Monday - Sunday: 10:00 AM - 10:00 PM</p>
+</div>
+</div>
+
+<div class="form-area">
+<h2>Send Us a Message</h2>
+<form id="contactForm">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="email" id="email" placeholder="Your Email" required>
+<input type="text" id="subject" placeholder="Subject" required>
+<textarea id="messageText" placeholder="Write your message..." required></textarea>
+<button type="submit">Send Message</button>
+<p id="message"></p>
+</form>
+</div>
+</section>
+
+<footer>
+<p>© 2026 <span>Restaurant.</span> All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("message").textContent="Thank you! Your message has been entered successfully.";
+this.reset();
+});
+</script>
+</body>
+</html>

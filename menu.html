@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Menu | Restaurant</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,serif;background:#f5f0e7;color:#252525}
+header{background:#14251d;padding:20px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{color:#c6a15b;font-size:28px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:0 12px;font-family:Arial}
+nav a:hover{color:#c6a15b}
+.hero{text-align:center;padding:65px 20px;background:linear-gradient(#14251dcc,#14251dcc),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400') center/cover;color:white}
+.hero h1{font-size:48px;color:#c6a15b;margin-bottom:12px}
+.hero p{font-family:Arial}
+.menu{padding:55px 8%;text-align:center}
+.menu h2{font-size:34px;color:#14251d;margin-bottom:12px}
+.subtitle{color:#777;margin-bottom:35px;font-family:Arial}
+.food-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px}
+.food-card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 5px 18px #0001;text-align:left}
+.food-card img{width:100%;height:200px;object-fit:cover}
+.food-card div{padding:18px}
+.food-card h3{color:#14251d;margin-bottom:8px}
+.food-card p{font-family:Arial;color:#777;font-size:14px;line-height:1.5}
+.price{display:block;color:#b18a43;font-weight:bold;margin-top:14px;font-size:19px}
+footer{text-align:center;background:#14251d;color:white;padding:25px;font-family:Arial}
+footer span{color:#c6a15b}
+@media(max-width:600px){header{justify-content:center;gap:15px}nav{text-align:center}nav a{margin:5px;font-size:13px}.hero h1{font-size:36px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">RESTAURANT.</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="about.html">About</a>
+<a href="reservation.html">Reservation</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Our Menu</h1>
+<p>Discover the taste of luxury and tradition.</p>
+</section>
+
+<section class="menu">
+<h2>Explore Our Dishes</h2>
+<p class="subtitle">Fresh ingredients. Beautiful flavours. Unforgettable experiences.</p>
+
+<div class="food-grid">
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1563379091339-03246963d96c?w=600" alt="Biryani">
+<div><h3>Special Chicken Biryani</h3><p>Authentic aromatic rice with delicious spices.</p><span class="price">₹249</span></div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" alt="Salad">
+<div><h3>Fresh Garden Salad</h3><p>Fresh vegetables with a delightful dressing.</p><span class="price">₹149</span></div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" alt="Pizza">
+<div><h3>Classic Italian Pizza</h3><p>Cheesy pizza topped with fresh ingredients.</p><span class="price">₹299</span></div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Burger">
+<div><h3>Signature Burger</h3><p>Juicy burger with fresh vegetables and cheese.</p><span class="price">₹199</span></div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600" alt="Samosa">
+<div><h3>Crispy Snacks</h3><p>Golden and crispy bites for every occasion.</p><span class="price">₹99</span></div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="Dessert">
+<div><h3>Sweet Dessert</h3><p>A delicious sweet ending to your meal.</p><span class="price">₹129</span></div>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 <span>Restaurant.</span> All Rights Reserved.</p>
+</footer>
+</body>
+</html>
